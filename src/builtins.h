@@ -1,5 +1,5 @@
 // builtins.h — command AND constant lookup for the 4D external scanner.
-// Source release: tool4d 21 R4 (build 21R4.100224).
+// Source release: tool4d 21 R3 (build 21R3.100192).
 // Replaces commands.h.
 //
 // GENERATED FILE. Regenerate with tools/generate_builtins.py; the table below
@@ -790,8 +790,6 @@ static const FourdBuiltin FOURD_BUILTINS[] = {
     { "Default index type", FOURD_CONSTANT },
     { "Default localization", FOURD_CONSTANT },
     { "DEFAULT TABLE", FOURD_COMMAND },
-    { "defer", FOURD_COMMAND },
-    { "Deferred formulas", FOURD_COMMAND },
     { "Degree", FOURD_CONSTANT },
     { "DEL ASCII code", FOURD_CONSTANT },
     { "DELAY PROCESS", FOURD_COMMAND },
