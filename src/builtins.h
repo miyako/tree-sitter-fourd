@@ -1,5 +1,5 @@
 // builtins.h — command AND constant lookup for the 4D external scanner.
-// Source release: tool4d 21 R4 (build 21R4.100224).
+// Source release: tool4d 21 R4 (build 21R4.100263).
 // Replaces commands.h.
 //
 // GENERATED FILE. Regenerate with tools/generate_builtins.py; the table below
@@ -2623,7 +2623,7 @@ static const FourdBuiltin FOURD_BUILTINS[] = {
     { "QUERY SELECTION BY FORMULA", FOURD_COMMAND },
     { "QUERY SELECTION WITH ARRAY", FOURD_COMMAND },
     { "QUERY WITH ARRAY", FOURD_COMMAND },
-    { "QUIC Connection Timeout", FOURD_CONSTANT },
+    { "QUIC Session Timeout", FOURD_CONSTANT },
     { "QUIT 4D", FOURD_COMMAND },
     { "Quote", FOURD_CONSTANT },
     { "Radian", FOURD_CONSTANT },
